@@ -1,0 +1,135 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>과학노트 · 개념 학습</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f8fa;color:#172c39;font:16px/1.55 system-ui,"맑은 고딕",sans-serif;letter-spacing:-.035em;word-break:keep-all;overflow-wrap:anywhere}header{background:white;border-bottom:1px solid #e4eaee}main,header div{width:min(820px,92%);margin:auto}header div,.row,.brand,nav,.flex{display:flex;align-items:center;gap:10px}header div,.row{justify-content:space-between}header div{height:70px}main{padding:42px 0 80px}button,input{font:inherit;letter-spacing:inherit;color:inherit;border:1px solid #dce4e8;background:white;border-radius:13px;padding:13px 18px}button{cursor:pointer;font-weight:650}button:hover{border-color:#128378;color:#08665e}button:active{transform:translateY(1px)}:focus-visible{outline:3px solid #59b8ab;outline-offset:2px}.bare,.brand{background:none;border:0;padding:8px 0}.brand{font-size:21px;font-weight:850}.bare,small,p{color:#5e7180;font-size:14px}svg{display:block}h1,h2,h3,p{margin:0}h1{font-size:clamp(25px,4vw,32px);letter-spacing:-.055em}h2{font-size:22px}nav{margin:22px 0 28px;gap:7px}nav button{padding:9px 19px;border-radius:28px;font-size:15px;color:#50616e}nav .on,nav .on:hover{background:#193544;color:white;border-color:#193544}.box,.cover{display:block;width:100%;background:white;border:1px solid #e0e7e9;border-radius:21px;padding:30px;margin:16px 0;box-shadow:0 4px 14px #1a364306}.cover{padding:0;text-align:left;overflow:hidden}.hero{overflow:hidden;position:relative;background:#e2f3f0;padding:32px;min-height:195px;display:flex;flex-direction:column;align-items:start;justify-content:center}.hero svg{position:absolute;right:0;bottom:0;width:46%}.hero>*:not(svg){position:relative}.hero strong{font-size:clamp(22px,3vw,27px);letter-spacing:-.05em;margin:12px 0 6px;max-width:65%}.pill{display:inline-block;background:#fffC;color:#087368;font-size:13px;padding:4px 10px;border-radius:8px;font-weight:700}.foot{padding:18px 30px}.foot b{color:#08776c;font-size:15px}.primary,.primary:hover{background:#08796d;border-color:#08796d;color:white}.primary:hover{background:#07655b}.flex>*{flex:1}.pick{display:block;text-align:left;width:100%;padding:21px;margin-top:14px;font-size:18px}.pick small{display:block;font-weight:400;margin-top:4px}.pick:after{content:'›';float:right;font-size:26px;margin-top:-41px;color:#08796d}.line{padding:18px 0;border-bottom:1px solid #e7ecee}.line:last-child{border:0}.line b,.good{color:#08796d}.line small{display:block;margin-bottom:4px}.line b{display:block;margin-top:5px}input{width:100%;padding:16px;margin:18px 0;font-size:17px}.quiz{max-width:660px;margin:0 auto}.quiz h2{margin:23px 0 12px;min-height:85px;font-size:clamp(21px,3vw,26px)}.bar{height:6px;border-radius:9px;background:#dfe7eb;overflow:hidden;margin:12px 0 20px}.bar div{background:#0d9182;height:100%}.bad{color:#b44336}#feedback{margin:0 0 18px;background:#f2f7f8;padding:15px;border-radius:12px}.center{text-align:center;margin-top:16px}.sp{margin-top:22px}button[disabled]{opacity:.5;cursor:default}
+@media(max-width:600px){main{padding-top:25px}header div{height:60px}nav{gap:4px;justify-content:space-between}nav button{font-size:13px;flex:auto;padding:10px 2px;white-space:nowrap}.box,.hero{padding:20px}.hero{min-height:180px}.hero svg{width:52%}.hero strong{max-width:72%;font-size:21px}.foot{padding:15px 19px}.foot small{font-size:12px}.flex button{padding:13px 5px}.quiz h2{min-height:0}.pick{padding:16px}.pick small{max-width:90%}.pick:after{display:none}}
+.setrow{display:flex;align-items:center;gap:6px}.setrow .cover{flex:1;min-width:0}.check{flex:none;display:flex;align-items:center;justify-content:center;width:46px;height:64px;margin-left:-12px;cursor:pointer}input[type=checkbox]{width:25px;height:25px;margin:0;padding:0;accent-color:#08796d;cursor:pointer}.setrow:has(:checked) .cover{border-color:#08796d;box-shadow:0 0 0 1px #08796d}.dock{position:sticky;bottom:14px;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;background:white;border:1px solid #dce4e8;border-radius:18px;padding:12px 12px 12px 22px;margin-top:22px;box-shadow:0 8px 26px #1a364322}.note{margin:14px 0 0}
+@media(max-width:600px){.setrow{gap:2px}.check{width:40px}}
+</style>
+<header><div><button class="brand" onclick="home()"><svg width="33" height="33" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#08796d"/><g fill="none" stroke="white" stroke-width="1.6"><ellipse cx="18" cy="18" rx="6" ry="13" transform="rotate(47 18 18)"/><ellipse cx="18" cy="18" rx="6" ry="13" transform="rotate(-47 18 18)"/></g><circle cx="18" cy="18" r="2.4" fill="#ffe095"/></svg>과학노트</button><button class="bare" onclick="home()">메인 화면</button></div></header>
+<main></main>
+<template id="art"><svg viewBox="0 0 370 195" aria-hidden="true"><circle cx="264" cy="62" r="35" fill="#ffd184"/><path stroke="#fff" stroke-linecap="round" stroke-width="6" d="M90 55h45m-29-10h22m180 30h49m-29-10h13"/><path fill="#a7dcd3" d="M0 195L108 99l34 24 57-48 63 66 58-54 50 30v78"/><path fill="#579f9b" d="M45 195L198 43l64 94 52-31 56 40v49"/><path fill="#337c7e" d="M198 43l-11 63 27 37-12 52h102z"/><path fill="#fff" d="M145 96l53-53 36 53-27-14-11 9-15-12-13 14-3-9z"/><path fill="#245963" d="M96 195l54-32 45-5 40-24 44 3 91-40v98"/><path fill="#438c83" d="M0 195l71-45 58-11 42 11 54 31 81 14"/><path fill="#103f4c" d="M133 195l73-18 66-10 64-31 34-5v64"/><g fill="#103f4c"><path id="tree" d="M323 147v-12h-14l9-17h-6l9-16h-5l10-21 10 21h-5l9 16h-6l9 17h-14v12z"/><use href="#tree" transform="translate(94 45) scale(.7)"/><use href="#tree" transform="translate(152 49) scale(.62)"/></g></svg></template>
+<script id="sets" type="application/json">[{"name": "광물과 암석, 판 구조론", "part": "지구과학", "q": [["광물", "암석을 이루는 천연 무기물로, 일정한 화학 조성과 결정 구조를 갖는 것은?", "광물"], ["광물", "암석을 이루는 대표적인 광물을 통틀어 무엇이라 하는가?", "조암 광물"], ["광물", "지각에서 부피 비율이 가장 큰 조암 광물 무리는?", "장석", "장석류"], ["광물", "광물을 긁어 얻은 가루의 색은?", "조흔색"], ["광물", "조흔색을 관찰할 때 쓰는 거친 백색 판은?", "조흔판", "초벌구이 자기판"], ["광물", "광물이 긁힘에 견디는 정도는?", "굳기", "경도"], ["광물", "광물 표면이 빛을 반사하여 나타내는 독특한 빛깔과 윤기는?", "광택"], ["광물", "광물이 특정한 방향을 따라 매끈하게 갈라지는 성질은?", "쪼개짐"], ["광물", "석영처럼 일정한 방향 없이 불규칙하게 부서지는 성질은?", "깨짐"], ["광물", "광물이 자석에 끌리는 성질은?", "자성"], ["광물", "검은색이며 자석에 강하게 끌리는 대표적인 철 광물은?", "자철석"], ["광물", "붉은 갈색의 조흔색을 보이는 대표적인 철 광물은?", "적철석"], ["광물", "금과 비슷한 황금색이지만 조흔색은 녹흑색인 광물은?", "황철석"], ["광물", "묽은 염산에 기포를 내며 반응하는 석회암의 주성분 광물은?", "방해석"], ["광물", "방해석에 묽은 염산을 떨어뜨리면 생기는 기체는?", "이산화 탄소", "CO2"], ["광물", "검은색을 띠고 얇은 판 모양으로 잘 쪼개지는 운모는?", "흑운모"], ["광물", "화강암에서 투명하거나 반투명하고 쪼개짐이 없는 광물은?", "석영"], ["광물", "광물의 상대적인 굳기를 1부터 10까지로 나타낸 척도는?", "모스 굳기계", "모스 경도계", "모스 굳기", "모스 경도"], ["광물", "모스 굳기 1에 해당하는 광물은?", "활석"], ["광물", "모스 굳기 10에 해당하는 광물은?", "다이아몬드", "금강석"], ["광물", "석영의 모스 굳기는 얼마인가?", "7", "7도"], ["광물", "방해석의 모스 굳기는 얼마인가?", "3", "3도"], ["광물", "A가 B에 흠집을 내고 B는 A에 흠집을 내지 못했다. 더 단단한 것은?", "A", "광물 A"], ["광물", "석영과 방해석을 서로 긁으면 흠집이 나는 쪽은?", "방해석"], ["광물", "불순물에 따라 겉보기 색이 다른 석영들의 조흔색은?", "흰색", "백색", "흰"], ["암석", "한 종류 이상의 광물이 모여 이루어진 덩어리는?", "암석"], ["암석", "지하에서 암석이 녹아 만들어진 고온의 물질은?", "마그마"], ["암석", "마그마가 지표로 흘러나온 것은?", "용암"], ["암석", "마그마나 용암이 식어 굳은 암석의 종류는?", "화성암"], ["암석", "마그마가 지하 깊은 곳에서 천천히 식어 굳은 화성암은?", "심성암"], ["암석", "용암 등이 지표 부근에서 빠르게 식어 굳은 화성암은?", "화산암", "분출암"], ["암석", "화성암의 광물 알갱이가 대체로 큰 조직은?", "조립질 조직", "조립질"], ["암석", "화성암의 광물 알갱이가 대체로 작은 조직은?", "세립질 조직", "세립질"], ["암석", "같은 성분의 마그마가 더 천천히 식으면 결정의 크기는 어떻게 되는가?", "커진다", "커짐", "크다", "증가한다", "증가"], ["암석", "어두운색의 세립질 화산암으로 제주도에 널리 분포하는 암석은?", "현무암"], ["암석", "밝은색의 조립질 심성암으로 석영과 장석이 풍부한 암석은?", "화강암"], ["암석", "현무암과 성분이 비슷한 어두운색의 심성암은?", "반려암"], ["암석", "화강암과 성분이 비슷한 밝은색의 화산암은?", "유문암"], ["암석", "현무암과 유문암의 중간 성분을 가진 대표적인 화산암은?", "안산암"], ["암석", "안산암에 대응하는 심성암은?", "섬록암"], ["암석", "현무암의 구멍은 용암에 들어 있던 무엇이 빠져나간 흔적인가?", "기체", "화산 가스", "가스"], ["암석", "퇴적물이 쌓여 굳어서 만들어진 암석은?", "퇴적암"], ["암석", "둥근 자갈이 주로 쌓여 굳은 암석은?", "역암"], ["암석", "모래가 주로 쌓여 굳은 암석은?", "사암"], ["암석", "진흙이 굳어 만들어진 퇴적암 중 얇게 잘 갈라지지 않는 것은?", "이암"], ["암석", "진흙이 굳어 얇은 판으로 잘 갈라지는 퇴적암은?", "셰일", "혈암"], ["암석", "탄산 칼슘 성분의 조개껍데기 등이 쌓여 굳은 암석은?", "석회암"], ["암석", "화산재가 주로 쌓여 굳은 퇴적암은?", "응회암"], ["암석", "퇴적물의 색이나 크기 차이로 나타나는 층 모양의 구조는?", "층리"], ["암석", "옛 생물의 유해나 생활 흔적이 지층에 남은 것은?", "화석"], ["암석의 변화", "기존 암석이 녹지 않은 채 열이나 압력으로 변하는 작용은?", "변성 작용"], ["암석의 변화", "변성 작용을 받아 만들어진 암석의 종류는?", "변성암"], ["암석의 변화", "석회암이 변성되어 만들어지는 암석은?", "대리암", "대리석"], ["암석의 변화", "석영이 많은 사암이 변성되어 만들어지는 암석은?", "규암"], ["암석의 변화", "화강암이 강한 변성 작용을 받아 줄무늬가 뚜렷해진 암석은?", "편마암", "화강 편마암"], ["암석의 변화", "셰일이 약한 변성 작용을 받아 얇은 판으로 쪼개지는 암석은?", "점판암", "슬레이트"], ["암석의 변화", "변성암에서 광물이 일정한 방향으로 배열된 줄무늬 구조는?", "엽리"], ["암석의 변화", "뜨거운 마그마 주변에서 주로 열에 의해 일어나는 변성 작용은?", "접촉 변성 작용", "접촉 변성", "열 변성 작용"], ["암석의 변화", "산맥이 형성될 때 넓은 지역에서 일어나는 변성 작용은?", "광역 변성 작용", "광역 변성"], ["암석의 변화", "암석이 여러 과정을 거쳐 다른 종류의 암석으로 계속 바뀌는 현상은?", "암석의 순환", "암석 순환"], ["암석의 변화", "지표의 암석이 제자리에서 부서지거나 성분이 변하는 작용은?", "풍화 작용", "풍화"], ["암석의 변화", "암석의 화학 성분이 그대로인 채 잘게 부서지는 풍화는?", "물리적 풍화", "기계적 풍화", "물리적 풍화 작용", "기계적 풍화 작용"], ["암석의 변화", "암석을 이루는 광물의 성분 자체가 달라지는 풍화는?", "화학적 풍화", "화학적 풍화 작용"], ["암석의 변화", "암석 틈의 물이 얼 때 부피는 어떻게 변하는가?", "늘어난다", "커진다", "증가한다", "팽창한다", "증가", "팽창", "커짐"], ["암석의 변화", "석회암이 이산화 탄소가 녹은 물에 녹는 것은 어떤 풍화인가?", "화학적 풍화", "화학적 풍화 작용"], ["암석의 변화", "물이나 바람 등이 지표를 깎아 내는 작용은?", "침식 작용", "침식"], ["암석의 변화", "흐르는 물이 자갈과 모래를 옮기는 작용은?", "운반 작용", "운반"], ["암석의 변화", "운반되던 물질이 쌓이는 작용은?", "퇴적 작용", "퇴적"], ["암석의 변화", "위에 쌓인 퇴적물의 무게로 아래의 퇴적물이 눌리는 작용은?", "다짐 작용", "압밀 작용", "다짐", "압밀"], ["암석의 변화", "물에 녹아 있던 성분이 석출되어 퇴적물 알갱이를 붙이는 작용은?", "교결 작용", "교결", "굳어짐 작용"], ["암석의 변화", "암석이 풍화되어 생긴 입자에 유기물 등이 섞인 것은?", "토양", "흙"], ["암석의 변화", "토양 아래에 있는 풍화되지 않은 원래의 암석은?", "기반암", "모암"], ["암석의 변화", "토양에서 지표 가까이에 있고 부식질이 풍부한 층은?", "표토", "표토층"], ["암석의 변화", "표토에서 씻겨 내려온 물질이 쌓이는 그 아래의 층은?", "심토", "심토층"], ["암석의 변화", "지하의 암석이 녹아 마그마가 되는 상태 변화는?", "용융", "융해", "녹음"], ["판 구조론", "지구의 가장 바깥쪽을 이루는 얇은 암석층은? (성분 기준)", "지각"], ["판 구조론", "지각과 외핵 사이에 있는 두꺼운 층은?", "맨틀"], ["판 구조론", "지구 내부에서 액체 상태인 핵의 바깥 부분은?", "외핵"], ["판 구조론", "지구 중심에 있는 고체 상태의 핵은?", "내핵"], ["판 구조론", "대륙 지각과 해양 지각 중 평균 두께가 더 큰 것은?", "대륙 지각"], ["판 구조론", "대륙 지각과 해양 지각 중 평균 밀도가 더 큰 것은?", "해양 지각"], ["판 구조론", "지각과 맨틀 최상부를 포함하는 단단한 층은?", "암석권", "암권"], ["판 구조론", "암석권을 이루는 크고 작은 조각을 각각 무엇이라 하는가?", "판", "지각판", "플레이트"], ["판 구조론", "판의 운동으로 지진과 화산 활동 등을 설명하는 이론은?", "판 구조론", "판 구조설"], ["판 구조론", "대륙 이동설을 주장한 독일 과학자는?", "베게너", "알프레트 베게너", "알프레드 베게너"], ["판 구조론", "베게너가 제안한 하나로 모여 있던 초대륙의 이름은?", "판게아", "판게아 대륙"], ["판 구조론", "남아메리카 동해안과 해안선 모양이 잘 맞는 대륙은?", "아프리카", "아프리카 대륙"], ["판 구조론", "대서양 양쪽 대륙에서 발견되어 대륙 이동의 증거가 된 담수 파충류는?", "메소사우루스", "메소사우루스 화석"], ["판 구조론", "두 판이 서로 멀어지는 경계는?", "발산형 경계", "발산형", "발산 경계"], ["판 구조론", "두 판이 서로 가까워지는 경계는?", "수렴형 경계", "수렴형", "수렴 경계"], ["판 구조론", "두 판이 옆으로 어긋나며 지나가는 경계는?", "보존형 경계", "보존형", "변환 경계"], ["판 구조론", "해양판이 갈라지는 곳에 길게 솟은 해저 산맥은?", "해령", "중앙 해령"], ["판 구조론", "한 판이 다른 판 아래로 들어가는 현상은?", "섭입", "섭입 작용"], ["판 구조론", "해양판이 섭입하는 곳에 발달하는 좁고 깊은 해저 골짜기는?", "해구"], ["판 구조론", "인도 대륙과 유라시아 대륙의 충돌로 만들어진 산맥은?", "히말라야산맥", "히말라야"], ["판 구조론", "해령에서 멀어질수록 해양 지각의 나이는 어떻게 되는가?", "많아진다", "증가한다", "증가", "오래된다", "오래됨", "커진다", "많아짐"], ["판 구조론", "지하에서 지진이 처음 발생한 지점은?", "진원"], ["판 구조론", "진원 바로 위의 지표 지점은?", "진앙"], ["판 구조론", "지진이 방출한 에너지를 바탕으로 나타내는 지진 자체의 크기는?", "규모", "지진 규모"], ["판 구조론", "특정 장소에서 지진으로 땅이 흔들린 정도를 나타내는 값은?", "진도", "지진 진도"]]}]</script>
+<script>
+// ── 설정 ──────────────────────────────────────────
+const FOLDER='문제모음' // 엑셀을 넣는 깃허브 폴더 이름
+const REPO=''           // 보통은 비워 둡니다. 컴퓨터에서 파일을 직접 열 때도 엑셀을 불러오려면 '아이디/저장소이름' (공개 저장소만)
+// ─────────────────────────────────────────────────
+let sets=JSON.parse(document.querySelector('#sets').textContent) // 기본 세트. 같은 이름의 엑셀이 있으면 엑셀이 우선합니다.
+const main=document.querySelector('main'),parts=['전체','물리','화학','생명과학','지구과학']
+let filter=0,s,pool,deck,index,n,ok,seen,miss,answered,active=false,mode,onHome=false,note='',lock=0
+const picked=new Set(),owner=new WeakMap()
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const norm=x=>x.normalize('NFC').replace(/\s/g,'').toLowerCase()
+const own=()=>sets.forEach(t=>t.q.forEach(q=>owner.set(q,t.name)))
+own()
+
+// ── 엑셀 불러오기 ─────────────────────────────────
+const mine=p=>{let a=p.normalize('NFC').split('/'),f=a.pop();return /\.xlsx$/i.test(f)&&!f.startsWith('~$')&&a.some(d=>norm(d)===norm(FOLDER))}
+const enc=p=>p.split('/').map(encodeURIComponent).join('/')
+async function json(url,opt){let r=await fetch(url,opt);if(!r.ok)throw Object.assign(Error(r.status),{status:r.status});return r.json()}
+async function repoFiles(repo){
+let key='sci-files:'+repo
+try{let a=(await json('https://api.github.com/repos/'+repo+'/git/trees/HEAD?recursive=1')).tree.filter(x=>x.type==='blob').map(x=>x.path).filter(mine)
+try{localStorage.setItem(key,JSON.stringify(a))}catch{}
+return a}catch(e){if(e.status===404)throw e
+// 깃허브 조회 횟수 제한에 걸렸을 때
+try{return (await json('https://data.jsdelivr.com/v1/packages/gh/'+repo+'@HEAD?structure=flat')).files.map(f=>f.name.slice(1)).filter(mine)}catch{}
+let old=null;try{old=JSON.parse(localStorage.getItem(key))}catch{}
+if(old)return old
+throw e}}
+async function findFiles(){
+let gh=location.hostname.match(/^([\w-]+)\.github\.io$/i),web=/^https?:/.test(location.protocol)
+if(web&&!gh)for(let base of new Set([new URL('.',location).href,new URL('/',location).href]))try{
+let a=await json(base+'files.json',{cache:'no-cache'});if(Array.isArray(a))return a.filter(mine).map(p=>({path:p,urls:[base+enc(p)]}))}catch{}
+let first=decodeURIComponent(location.pathname.split('/')[1]||''),list=[]
+if(REPO)list.push(REPO.replace(/^https?:\/\/github\.com\//,'').replace(/(\.git)?\/*$/,''))
+else if(gh){if(first&&!/\.html?$/i.test(first))list.push(gh[1]+'/'+first);list.push(gh[1]+'/'+gh[1]+'.github.io')}
+let err;for(let repo of list)try{
+let site=gh?location.origin+'/'+(/\.github\.io$/i.test(repo)?'':repo.split('/')[1]+'/'):''
+return (await repoFiles(repo)).map(p=>({path:p,urls:[...(site?[site+enc(p)]:[]),'https://raw.githubusercontent.com/'+repo+'/HEAD/'+enc(p)]}))}catch(e){err=e}
+if(err)throw err
+return null}
+function script(src){return new Promise((ok,no)=>{let e=document.createElement('script');e.src=src;e.onload=ok;e.onerror=no;document.head.append(e)})}
+async function reader(){if(window.XLSX)return
+try{await script('https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.mini.min.js')}catch{await script('https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.mini.min.js')}}
+async function download(f){for(let u of f.urls)try{let r=await fetch(u,{cache:'no-cache'});if(!r.ok)continue
+let b=new Uint8Array(await r.arrayBuffer());if(b[0]===80&&b[1]===75)return b}catch{}
+throw Error('파일을 내려받지 못했어요')}
+const subject=x=>({물리학:'물리',생물:'생명과학',생물학:'생명과학',생명:'생명과학',지학:'지구과학',지구:'지구과학'})[x]||x||'기타'
+function parse(bytes,file,warn){
+let wb=XLSX.read(bytes,{type:'array'}),out=[],title=file.replace(/\.xlsx$/i,'')
+for(let sheet of wb.SheetNames){
+let rows=XLSX.utils.sheet_to_json(wb.Sheets[sheet],{header:1,raw:false,defval:''}).map(r=>r.map(x=>String(x).normalize('NFC').trim()))
+let h=rows.findIndex(r=>r.includes('문제')&&r.includes('정답'));if(h<0)continue
+let head=rows[h].map(norm),qi=head.indexOf('문제'),ai=head.indexOf('정답'),ti=head.indexOf('소주제')
+let more=head.map((x,i)=>i).filter(i=>i>ai&&(!head[i]||head[i].startsWith('인정')))
+let meta=k=>(rows.slice(0,h).find(r=>norm(r[0])===k)||[])[1]||'',topic='',q=[],skip=[]
+rows.slice(h+1).forEach((r,i)=>{if(ti>=0&&r[ti])topic=r[ti]
+if(r[qi]&&r[ai])q.push([topic||'기타',r[qi],r[ai],...more.map(j=>r[j]).filter(Boolean)]);else if(r[qi]||r[ai])skip.push(h+i+2)})
+if(skip.length)warn.push(file+': 문제나 정답이 빈 '+skip.join(', ')+'행은 뺐어요.')
+if(q.length)out.push({name:meta('세트이름')||title,part:subject(meta('과목').replace(/\s/g,'')),q})}
+if(!out.length)throw Error("'문제'와 '정답' 칸이 있는 표를 찾지 못했어요")
+return out}
+async function load(){
+let warn=[],found=[]
+try{let files=await findFiles()
+if(!files)note=/^https?:/.test(location.protocol)?'엑셀 목록을 찾지 못해 기본 세트만 보여요.':'지금은 기본 세트만 보여요. 깃허브에 올려서 열면 '+FOLDER+' 폴더의 엑셀이 함께 나와요.'
+else if(!files.length)note=FOLDER+' 폴더에 엑셀 파일이 없어요.'
+else{files.sort((a,b)=>a.path.localeCompare(b.path,'ko',{numeric:true}));await reader()
+let all=await Promise.all(files.map(async f=>{let name=f.path.normalize('NFC').split('/').pop();try{return parse(await download(f),name,warn)}catch(e){warn.push(name+': '+e.message);return []}}))
+let used=new Set();for(let t of all.flat()){let base=t.name,k=2;while(used.has(norm(t.name)))t.name=base+' ('+k+++')';used.add(norm(t.name));found.push(t)}
+sets=[...found,...sets.filter(t=>!used.has(norm(t.name)))];own()
+for(let t of sets)if(!parts.includes(t.part))parts.push(t.part)
+note=warn.join('\n')}}catch(e){note='엑셀 문제를 불러오지 못했어요. 인터넷 연결을 확인하고 새로고침해 주세요.'}
+if(onHome)home(filter,true)}
+
+// ── 화면 ──────────────────────────────────────────
+function show(x,keep){onHome=false;main.innerHTML=x;if(!keep)window.scrollTo(0,0)}
+function hero(t){return '<div class="hero">'+(t.part==='지구과학'?document.querySelector('#art').innerHTML:'')+'<span class="pill">'+esc(t.part)+'</span><strong>'+esc(t.name)+'</strong><small>주관식 · '+t.q.length+'문항</small></div>'}
+function home(f=0,keep){
+if(active&&!confirm('학습을 끝내고 메인 화면으로 돌아갈까요? 이번 기록이 사라집니다.'))return
+active=false;filter=f
+let a=sets.filter(t=>!f||t.part===parts[f])
+show('<div class="row"><h1>학습 세트</h1><small>'+a.length+'개 세트</small></div><nav>'+parts.map((v,i)=>'<button aria-pressed="'+(i===f)+'" class="'+(i===f?'on':'')+'" onclick="home('+i+')">'+esc(v)+'</button>').join('')+'</nav>'+(note?'<p class="note">'+esc(note).replaceAll('\n','<br>')+'</p>':'')+(a.map(t=>{let i=sets.indexOf(t);return '<div class="setrow"><label class="check"><input type="checkbox" aria-labelledby="set'+i+'" onchange="pick('+i+',this.checked)"'+(picked.has(norm(t.name))?' checked':'')+'></label><button class="cover" id="set'+i+'" onclick="selectSet('+i+')">'+hero(t)+'<div class="row foot"><small>'+[...new Set(t.q.map(q=>q[0]))].length+'개 소주제</small><b>세트 열기　→</b></div></button></div>'}).join('')||'<div class="box center">아직 '+esc(parts[f])+' 세트가 없어요.</div>')+'<div class="dock"><span id="picked" role="status"></span><button class="primary" onclick="startPicked()">학습하기</button></div>',keep)
+onHome=true;dock()
+}
+const chosen=()=>sets.filter(t=>picked.has(norm(t.name)))
+function pick(i,on){let k=norm(sets[i].name);on?picked.add(k):picked.delete(k);dock()}
+function dock(){let a=chosen();document.querySelector('#picked').innerHTML=a.length?'<b>'+a.length+'개 세트</b> · '+a.reduce((x,t)=>x+t.q.length,0)+'문항':'<small>학습할 세트를 체크하세요</small>';document.querySelector('.dock button').disabled=!a.length}
+function startPicked(){let a=chosen();if(!a.length)return
+s=a.length===1?a[0]:{name:a[0].name+' 외 '+(a.length-1)+'개 세트',all:a.map(t=>t.name).join(', '),part:'',q:a.flatMap(t=>t.q)}
+modes()}
+function selectSet(i){s=sets[i];detail()}
+function back(fn,label){return '<button class="bare" onclick="'+fn+'">←　'+label+'</button>'}
+function detail(){active=false;show(back('home(filter)','학습 세트')+'<section class="cover">'+hero(s)+'<div class="foot flex"><button onclick="list()">문제 보기</button><button class="primary" onclick="modes()">학습하기</button></div></section>')}
+function lines(q){return q.map((r,i)=>'<div class="line"><small>'+String(i+1).padStart(2,'0')+'　'+(s.all?esc(owner.get(r))+' · ':'')+esc(r[0])+'</small>'+esc(r[1])+'<b>'+esc(r[2])+'</b></div>').join('')}
+function list(){show('<div class="row">'+back('detail()','세트로')+'<button class="primary" onclick="modes()">학습하기</button></div><h2 class="sp">'+esc(s.name)+'</h2><input type="search" aria-label="문제와 정답 검색" placeholder="문제와 정답 검색"><p id="count"></p><section class="box"></section>')
+let input=main.querySelector('input');input.oninput=()=>{let q=s.q.filter(r=>norm(r.join(' ')).includes(norm(input.value)));document.querySelector('#count').textContent=q.length+'문항';main.querySelector('section').innerHTML=lines(q)||'검색 결과가 없어요.'};input.oninput()}
+function modes(){show((s.all?back('home(filter)','학습 세트'):back('detail()','세트로'))+'<section class="box"><p>'+esc(s.all||s.name)+'</p><h2>학습 모드 선택</h2><button class="pick" onclick="start(0)">한 회분 풀기<small>'+s.q.length+'문항을 무작위 순서로 한 번씩 풉니다.</small></button><button class="pick" onclick="start(1)">무한 모드<small>한 바퀴 돌 때마다 순서를 다시 섞어 반복합니다.</small></button></section>')}
+
+// ── 학습 ──────────────────────────────────────────
+function shuffle(prev){deck=pool.slice();for(let i=deck.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}if(deck.length>1&&deck[0]===prev)[deck[0],deck[1]]=[deck[1],deck[0]];index=0}
+function start(m){pool=m===2?[...miss]:s.q;mode=m;active=true;miss=new Set();n=ok=seen=0;shuffle();ask()}
+function stats(){return '정답 '+ok+'　오답 '+(n-ok-seen)+'　정답 보기 '+seen}
+const isEnter=e=>e.key==='Enter'||e.code==='Enter'||e.code==='NumpadEnter'
+// 채점한 엔터가 그대로 '다음 문제'까지 눌러 버리는 것을 막습니다.
+document.addEventListener('keydown',e=>{if(active&&answered&&isEnter(e)&&(e.repeat||Date.now()<lock)){e.preventDefault();e.stopPropagation()}},true)
+function ask(){answered=false;let q=deck[index];show('<div class="quiz"><div class="row"><b>'+['한 회분 풀기','무한 모드','복습'][mode]+'</b><button class="bare" onclick="finish()">학습 종료</button></div><div class="row"><small>'+esc(q[0])+'</small><b>'+(mode===1?Math.floor(n/pool.length+1)+'회차　':'')+(index+1)+' / '+pool.length+'</b></div><div class="bar"><div style="width:'+100*index/pool.length+'%"></div></div><section class="box"><p>'+esc(owner.get(q)||s.name)+'</p><h2>'+esc(q[1])+'</h2><form><input aria-label="답" placeholder="답을 입력하고 엔터" autocomplete="off" spellcheck="false" enterkeyhint="go"><div id="actions" class="flex"><button type="button" onclick="grade(true)">정답 보기</button><button class="primary" disabled>채점하기</button></div></form></section><p class="center" id="stats">'+stats()+'</p></div>')
+let form=main.querySelector('form'),a=form.querySelector('input');a.oninput=()=>form.querySelector('.primary').disabled=!a.value.trim();form.onsubmit=e=>{e.preventDefault();if(!answered)grade(false)}
+a.onkeydown=e=>{if(!isEnter(e)||e.repeat)return
+if(answered){e.preventDefault();return next()}
+// 한글은 마지막 글자가 조합 중일 때 엔터가 글자 확정에만 쓰이므로, 확정된 직후 채점합니다.
+if(e.isComposing||e.keyCode===229)setTimeout(()=>{if(a.isConnected&&!answered)grade(false)},30)
+else{e.preventDefault();grade(false)}}
+a.focus({preventScroll:true})}
+function grade(reveal){let a=main.querySelector('input'),q=deck[index];if(answered||(!reveal&&!a.value.trim()))return
+answered=true;lock=Date.now()+300;a.readOnly=true;n++;let right=!reveal&&q.slice(2).some(x=>norm(x)===norm(a.value))
+if(right)ok++;else miss.add(q);if(reveal)seen++
+document.querySelector('#stats').textContent=stats();document.querySelector('.bar div').style.width=100*(index+1)/pool.length+'%'
+let el=document.querySelector('#actions');el.className='';el.innerHTML='<div id="feedback" role="status"><b class="'+(right?'good':reveal?'':'bad')+'">'+(right?'정답입니다':reveal?'정답 보기':'오답입니다')+'</b>　'+esc(q[2])+'</div><button type="button" style="width:100%" class="primary" onclick="next()">'+(mode!==1&&index+1===pool.length?'결과 보기':'다음 문제　→')+'</button>';el.querySelector('button').focus()}
+function next(){if(!answered)return;let prev=deck[index];if(++index===deck.length){if(mode!==1)return finish();shuffle(prev)}ask()}
+function finish(){active=false;if(!n)return modes()
+show('<h1>학습 결과</h1><section class="box"><p>'+esc(s.name)+'</p><h2 class="sp">'+n+'문항 중 '+ok+'문항 정답</h2><p>'+stats()+'</p><div class="flex sp"><button onclick="home()">메인 화면</button><button onclick="modes()">다시 학습</button></div>'+(miss.size?'<button class="primary sp" style="width:100%" onclick="start(2)">오답과 정답 본 문제 복습하기 ('+miss.size+')</button>'+lines([...miss]):'')+'</section>')}
+home()
+load()
+</script></html>
